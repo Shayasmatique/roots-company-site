@@ -1,0 +1,25 @@
+/* Studio navigation: align its contents as before, but shade the full viewport. */
+.site-navigation-layer:has(.hero-navigation:not(.is-scrolled))::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: clamp(110px, 12vw, 165px);
+  pointer-events: none;
+  background: linear-gradient(180deg, rgb(5 8 15 / .82), rgb(5 8 15 / .52) 48%, transparent);
+}
+.site-navigation-layer .hero-navigation:not(.is-scrolled) {
+  background: transparent;
+  box-shadow: none;
+  border-bottom-color: transparent;
+}
+.site-navigation-layer .hero-navigation.is-scrolled {
+  background: rgb(7 14 24 / .93);
+}
+@media (max-width: 424px) {
+  .site-navigation-layer .header-booking {
+    white-space: normal;
+    text-align: center;
+    line-height: 1.15;
+  }
+  .site-navigation-layer .header-booking svg { flex-shrink: 0; }
+}
