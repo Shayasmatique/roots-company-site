@@ -13,7 +13,30 @@
   border-bottom-color: transparent;
 }
 .site-navigation-layer .hero-navigation.is-scrolled {
-  background: rgb(7 14 24 / .93);
+  height: 64px;
+  background: rgb(7 14 24 / .70);
+  border-bottom-color: transparent;
+  box-shadow: none;
+}
+.site-navigation-layer .hero-navigation.is-scrolled .header-booking {
+  color: #e7fcff;
+  background: rgb(9 17 29 / .76);
+  border-color: rgb(143 216 238 / .42);
+  box-shadow: none;
+  text-shadow: none;
+}
+@media (hover: hover) and (pointer: fine) {
+  .site-navigation-layer .hero-navigation.is-scrolled .header-booking:hover {
+    border-color: #9cecff;
+    box-shadow: 0 0 14px rgb(89 218 250 / .32);
+  }
+}
+.site-navigation-layer .hero-navigation.is-scrolled :is(a, button):focus-visible {
+  outline: 2px solid #d5f7ff;
+  outline-offset: 3px;
+}
+.site-navigation-layer .hero-navigation.is-scrolled .header-booking:focus-visible {
+  box-shadow: 0 0 14px rgb(89 218 250 / .32);
 }
 @media (max-width: 424px) {
   .site-navigation-layer .header-booking {
